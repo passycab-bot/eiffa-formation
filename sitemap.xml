@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://formation.eiffa.fr/</loc></url>
-  <url><loc>https://formation.eiffa.fr/formations.html</loc></url>
-  <url><loc>https://formation.eiffa.fr/entreprises.html</loc></url>
-  <url><loc>https://formation.eiffa.fr/formateurs.html</loc></url>
-  <url><loc>https://formation.eiffa.fr/contact.html</loc></url>
-  <url><loc>https://formation.eiffa.fr/informations-juridiques.html</loc></url>
+  <url><loc>https://formation.eiffa.fr/formations</loc></url>
+  <url><loc>https://formation.eiffa.fr/entreprises</loc></url>
+  <url><loc>https://formation.eiffa.fr/formateurs</loc></url>
+  <url><loc>https://formation.eiffa.fr/contact</loc></url>
+  <url><loc>https://formation.eiffa.fr/informations-juridiques</loc></url>
   <url><loc>https://formation.eiffa.fr/fiche-formation?id=1-1</loc></url>
   <url><loc>https://formation.eiffa.fr/fiche-formation?id=1-2</loc></url>
   <url><loc>https://formation.eiffa.fr/fiche-formation?id=1-3</loc></url>
@@ -67,18 +67,18 @@
   <url><loc>https://formation.eiffa.fr/fiche-formation?id=10-5</loc></url>
   <url><loc>https://formation.eiffa.fr/fiche-formation?id=10-6</loc></url>
   <url><loc>https://formation.eiffa.fr/blog/</loc></url>
-  <url><loc>https://formation.eiffa.fr/blog/formation-chatgpt-agents-immobiliers.html</loc></url>
-  <url><loc>https://formation.eiffa.fr/blog/prospection-commerciale-chatgpt.html</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://formation.eiffa.fr/blog/devenir-formateur-independant-sans-diplome.html</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://formation.eiffa.fr/blog/formation-renouvellement-carte-t.html</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://formation.eiffa.fr/blog/formation-gestion-clients-difficiles.html</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://formation.eiffa.fr/blog/formation-techniques-vente-negociation.html</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://formation.eiffa.fr/blog/formation-chatgpt-taches-administratives.html</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://formation.eiffa.fr/blog/formation-relation-client-haut-de-gamme.html</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://formation.eiffa.fr/blog/formation-gestion-temps-priorites.html</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://formation.eiffa.fr/blog/formation-prospection-telephonique-b2b.html</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://formation.eiffa.fr/blog/formation-excel-gestion-entreprise.html</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://formation.eiffa.fr/blog/formation-management-motivation-equipes.html</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://formation.eiffa.fr/blog/formation-prise-de-parole-public.html</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://formation.eiffa.fr/blog/formation-intelligence-artificielle-rh.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://formation.eiffa.fr/blog/formation-chatgpt-agents-immobiliers</loc></url>
+  <url><loc>https://formation.eiffa.fr/blog/prospection-commerciale-chatgpt</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://formation.eiffa.fr/blog/devenir-formateur-independant-sans-diplome</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://formation.eiffa.fr/blog/formation-renouvellement-carte-t</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://formation.eiffa.fr/blog/formation-gestion-clients-difficiles</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://formation.eiffa.fr/blog/formation-techniques-vente-negociation</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://formation.eiffa.fr/blog/formation-chatgpt-taches-administratives</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://formation.eiffa.fr/blog/formation-relation-client-haut-de-gamme</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://formation.eiffa.fr/blog/formation-gestion-temps-priorites</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://formation.eiffa.fr/blog/formation-prospection-telephonique-b2b</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://formation.eiffa.fr/blog/formation-excel-gestion-entreprise</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://formation.eiffa.fr/blog/formation-management-motivation-equipes</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://formation.eiffa.fr/blog/formation-prise-de-parole-public</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://formation.eiffa.fr/blog/formation-intelligence-artificielle-rh</loc><lastmod>2026-12-09</lastmod></url>
 </urlset>
