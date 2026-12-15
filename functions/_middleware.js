@@ -44,7 +44,7 @@ export function renderCourse(source, id) {
   html=html.replace(/<noscript>[\s\S]*?<\/noscript>/g,"");
   html=html.replace(/<title>[\s\S]*?<\/title>/,"<title>"+escape(d.title)+" | EIFFA Formation</title>");
   html=html.replace("</head>",'<meta name="robots" content="'+(d.reg?"noindex,nofollow":"index,follow")+'"><link rel="canonical" href="https://formation.eiffa.fr/fiche-formation?id='+encodeURIComponent(d.id)+'"><meta name="description" content="'+escape("Formation "+d.title+" : objectifs, programme, public et modalités. Consultez la fiche EIFFA Formation et demandez un devis adapté à votre équipe.")+'"></head>');
-  return html.replace("</body>",'<script>document.getElementById("print-sheet").addEventListener("click",()=>window.print());</script></body>');
+  return html.replace("</body>",'<script defer src="/assets/eiffa-statistiques.js"></script><script>document.getElementById("print-sheet").addEventListener("click",()=>window.print());</script></body>');
 }
 export async function onRequest(context) {
   const url=new URL(context.request.url);
