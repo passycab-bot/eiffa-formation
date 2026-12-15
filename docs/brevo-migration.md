@@ -1,0 +1,9 @@
+# Migration Brevo — préparation
+Ne pas activer en production avant validation. Aucun secret dans GitHub.
+- Cloudflare Pages: EIFFA_BREVO_ENABLED=false (ou absent). Configurer BREVO_API_KEY, DEVIS_SENDER_EMAIL (expéditeur vérifié), EIFFA_INBOX_EMAIL, TURNSTILE_SITE_KEY, TURNSTILE_SECRET dans les paramètres Cloudflare. Turnstile doit autoriser le domaine de test et production.
+- Vérifier DPA, sous-traitants, transferts, rétention des logs (cible 30 jours), désactiver aperçus et traceurs non nécessaires. Mettre à jour la politique et les notices des trois formulaires AVANT activation, notamment Brevo et Turnstile et le recours possible à Formspree.
+- Configurer limitation de débit sur POST /api/formulaires-brevo, vérifier quota et expéditeur, authentification DNS. Tester en environnement isolé avec données fictives, puis vérifier réception interne et accusé, échec captcha, quota, erreur réseau, absence de double envoi, mobile et accessibilité.
+- GET /api/formulaires-brevo ne contient aucune donnée personnelle et annonce la disponibilité. Si absent, désactivé ou inaccessible, le client utilise Formspree. Une fois la voie Brevo choisie, aucun renvoi automatique vers Formspree après POST ou échec captcha. Un accusé échoué ne relance pas la notification interne.
+- Le retour API Brevo signifie acceptation par le service, pas livraison en boîte. Aucun ajout CRM ou campagne automatique. Le compteur devis reste soumis au consentement.
+- Après validation explicite, activer EIFFA_BREVO_ENABLED=true puis redéployer. Retour arrière: false puis redéployer. Ne supprimer Formspree qu'après validation séparée et traitement de ses anciennes données.
+- L'ancienne API /api/devis est indépendante: conserver DEVIS_AUTO_ENABLED=false si inutilisée. Les tests de production, la configuration Cloudflare et les garanties contractuelles ne sont pas réalisés par ce commit.
