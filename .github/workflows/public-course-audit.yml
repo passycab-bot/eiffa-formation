@@ -1,0 +1,28 @@
+name: Public course HTTP audit
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'formations/**'
+      - 'scripts/audit-public-courses.mjs'
+      - '.github/workflows/public-course-audit.yml'
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Wait for public deployment
+        run: sleep 120
+      - run: node scripts/audit-public-courses.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: public-course-audit
+          path: public-audit/
