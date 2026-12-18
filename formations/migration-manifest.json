@@ -1,0 +1,302 @@
+[
+  {
+    "id": "1-1",
+    "path": "formations/manipulation-des-extincteurs-1-1.html",
+    "canonical": "https://formation.eiffa.fr/fiche-formation?id=1-1"
+  },
+  {
+    "id": "1-2",
+    "path": "formations/equipier-de-premiere-intervention-epi-1-2.html",
+    "canonical": "https://formation.eiffa.fr/fiche-formation?id=1-2"
+  },
+  {
+    "id": "1-3",
+    "path": "formations/equipier-de-seconde-intervention-esi-1-3.html",
+    "canonical": "https://formation.eiffa.fr/fiche-formation?id=1-3"
+  },
+  {
+    "id": "1-4",
+    "path": "formations/guide-file-et-serre-file-1-4.html",
+    "canonical": "https://formation.eiffa.fr/fiche-formation?id=1-4"
+  },
+  {
+    "id": "1-5",
+    "path": "formations/exercice-d-evacuation-incendie-1-5.html",
+    "canonical": "https://formation.eiffa.fr/fiche-formation?id=1-5"
+  },
+  {
+    "id": "1-6",
+    "path": "formations/sensibilisation-aux-risques-d-incendie-1-6.html",
+    "canonical": "https://formation.eiffa.fr/fiche-formation?id=1-6"
+  },
+  {
+    "id": "2-1",
+    "path": "formations/gestes-et-postures-au-travail-2-1.html",
+    "canonical": "https://formation.eiffa.fr/fiche-formation?id=2-1"
+  },
+  {
+    "id": "2-2",
+    "path": "formations/prevention-des-troubles-musculosquelettiques-tms-2-2.html",
+    "canonical": "https://formation.eiffa.fr/fiche-formation?id=2-2"
+  },
+  {
+    "id": "2-3",
+    "path": "formations/ergonomie-du-poste-de-travail-2-3.html",
+    "canonical": "https://formation.eiffa.fr/fiche-formation?id=2-3"
+  },
+  {
+    "id": "2-4",
+    "path": "formations/prevention-des-risques-psychosociaux-rps-2-4.html",
+    "canonical": "https://formation.eiffa.fr/fiche-formation?id=2-4"
+  },
+  {
+    "id": "2-5",
+    "path": "formations/prevention-des-risques-lies-au-travail-sur-ecran-2-5.html",
+    "canonical": "https://formation.eiffa.fr/fiche-formation?id=2-5"
+  },
+  {
+    "id": "2-6",
+    "path": "formations/sensibilisation-aux-risques-professionnels-dans-le-btp-2-6.html",
+    "canonical": "https://formation.eiffa.fr/fiche-formation?id=2-6"
+  },
+  {
+    "id": "3-1",
+    "path": "formations/techniques-de-vente-3-1.html",
+    "canonical": "https://formation.eiffa.fr/fiche-formation?id=3-1"
+  },
+  {
+    "id": "3-2",
+    "path": "formations/prospection-commerciale-3-2.html",
+    "canonical": "https://formation.eiffa.fr/fiche-formation?id=3-2"
+  },
+  {
+    "id": "3-3",
+    "path": "formations/negociation-commerciale-3-3.html",
+    "canonical": "https://formation.eiffa.fr/fiche-formation?id=3-3"
+  },
+  {
+    "id": "3-4",
+    "path": "formations/traitement-des-objections-3-4.html",
+    "canonical": "https://formation.eiffa.fr/fiche-formation?id=3-4"
+  },
+  {
+    "id": "3-5",
+    "path": "formations/fidelisation-de-la-clientele-3-5.html",
+    "canonical": "https://formation.eiffa.fr/fiche-formation?id=3-5"
+  },
+  {
+    "id": "3-6",
+    "path": "formations/gestion-des-clients-difficiles-3-6.html",
+    "canonical": "https://formation.eiffa.fr/fiche-formation?id=3-6"
+  },
+  {
+    "id": "4-1",
+    "path": "formations/initiation-a-chatgpt-4-1.html",
+    "canonical": "https://formation.eiffa.fr/fiche-formation?id=4-1"
+  },
+  {
+    "id": "4-2",
+    "path": "formations/intelligence-artificielle-en-entreprise-4-2.html",
+    "canonical": "https://formation.eiffa.fr/fiche-formation?id=4-2"
+  },
+  {
+    "id": "4-3",
+    "path": "formations/utilisation-de-microsoft-copilot-4-3.html",
+    "canonical": "https://formation.eiffa.fr/fiche-formation?id=4-3"
+  },
+  {
+    "id": "4-4",
+    "path": "formations/redaction-de-prompts-efficaces-4-4.html",
+    "canonical": "https://formation.eiffa.fr/fiche-formation?id=4-4"
+  },
+  {
+    "id": "4-5",
+    "path": "formations/prospection-commerciale-avec-l-ia-4-5.html",
+    "canonical": "https://formation.eiffa.fr/fiche-formation?id=4-5"
+  },
+  {
+    "id": "4-6",
+    "path": "formations/creation-de-contenus-professionnels-avec-l-ia-4-6.html",
+    "canonical": "https://formation.eiffa.fr/fiche-formation?id=4-6"
+  },
+  {
+    "id": "5-1",
+    "path": "formations/les-fondamentaux-du-management-5-1.html",
+    "canonical": "https://formation.eiffa.fr/fiche-formation?id=5-1"
+  },
+  {
+    "id": "5-2",
+    "path": "formations/management-d-equipe-5-2.html",
+    "canonical": "https://formation.eiffa.fr/fiche-formation?id=5-2"
+  },
+  {
+    "id": "5-3",
+    "path": "formations/management-de-proximite-5-3.html",
+    "canonical": "https://formation.eiffa.fr/fiche-formation?id=5-3"
+  },
+  {
+    "id": "5-4",
+    "path": "formations/leadership-5-4.html",
+    "canonical": "https://formation.eiffa.fr/fiche-formation?id=5-4"
+  },
+  {
+    "id": "5-5",
+    "path": "formations/motivation-des-collaborateurs-5-5.html",
+    "canonical": "https://formation.eiffa.fr/fiche-formation?id=5-5"
+  },
+  {
+    "id": "5-6",
+    "path": "formations/conduite-des-entretiens-professionnels-5-6.html",
+    "canonical": "https://formation.eiffa.fr/fiche-formation?id=5-6"
+  },
+  {
+    "id": "6-1",
+    "path": "formations/excel-initiation-6-1.html",
+    "canonical": "https://formation.eiffa.fr/fiche-formation?id=6-1"
+  },
+  {
+    "id": "6-2",
+    "path": "formations/excel-perfectionnement-6-2.html",
+    "canonical": "https://formation.eiffa.fr/fiche-formation?id=6-2"
+  },
+  {
+    "id": "6-3",
+    "path": "formations/word-6-3.html",
+    "canonical": "https://formation.eiffa.fr/fiche-formation?id=6-3"
+  },
+  {
+    "id": "6-4",
+    "path": "formations/powerpoint-6-4.html",
+    "canonical": "https://formation.eiffa.fr/fiche-formation?id=6-4"
+  },
+  {
+    "id": "6-5",
+    "path": "formations/outlook-et-gestion-des-e-mails-6-5.html",
+    "canonical": "https://formation.eiffa.fr/fiche-formation?id=6-5"
+  },
+  {
+    "id": "6-6",
+    "path": "formations/microsoft-teams-et-travail-collaboratif-6-6.html",
+    "canonical": "https://formation.eiffa.fr/fiche-formation?id=6-6"
+  },
+  {
+    "id": "7-1",
+    "path": "formations/prise-de-parole-en-public-7-1.html",
+    "canonical": "https://formation.eiffa.fr/fiche-formation?id=7-1"
+  },
+  {
+    "id": "7-2",
+    "path": "formations/communication-interpersonnelle-7-2.html",
+    "canonical": "https://formation.eiffa.fr/fiche-formation?id=7-2"
+  },
+  {
+    "id": "7-3",
+    "path": "formations/gestion-des-conflits-7-3.html",
+    "canonical": "https://formation.eiffa.fr/fiche-formation?id=7-3"
+  },
+  {
+    "id": "7-4",
+    "path": "formations/accueil-physique-et-telephonique-7-4.html",
+    "canonical": "https://formation.eiffa.fr/fiche-formation?id=7-4"
+  },
+  {
+    "id": "7-5",
+    "path": "formations/communication-ecrite-professionnelle-7-5.html",
+    "canonical": "https://formation.eiffa.fr/fiche-formation?id=7-5"
+  },
+  {
+    "id": "7-6",
+    "path": "formations/assertivite-et-confiance-en-soi-7-6.html",
+    "canonical": "https://formation.eiffa.fr/fiche-formation?id=7-6"
+  },
+  {
+    "id": "8-1",
+    "path": "formations/gestion-du-temps-et-des-priorites-8-1.html",
+    "canonical": "https://formation.eiffa.fr/fiche-formation?id=8-1"
+  },
+  {
+    "id": "8-2",
+    "path": "formations/gestion-du-stress-8-2.html",
+    "canonical": "https://formation.eiffa.fr/fiche-formation?id=8-2"
+  },
+  {
+    "id": "8-3",
+    "path": "formations/organisation-du-travail-8-3.html",
+    "canonical": "https://formation.eiffa.fr/fiche-formation?id=8-3"
+  },
+  {
+    "id": "8-4",
+    "path": "formations/conduite-de-reunions-8-4.html",
+    "canonical": "https://formation.eiffa.fr/fiche-formation?id=8-4"
+  },
+  {
+    "id": "8-5",
+    "path": "formations/gestion-de-projet-8-5.html",
+    "canonical": "https://formation.eiffa.fr/fiche-formation?id=8-5"
+  },
+  {
+    "id": "8-6",
+    "path": "formations/travail-en-equipe-8-6.html",
+    "canonical": "https://formation.eiffa.fr/fiche-formation?id=8-6"
+  },
+  {
+    "id": "9-1",
+    "path": "formations/techniques-de-recrutement-9-1.html",
+    "canonical": "https://formation.eiffa.fr/fiche-formation?id=9-1"
+  },
+  {
+    "id": "9-2",
+    "path": "formations/integration-des-nouveaux-collaborateurs-9-2.html",
+    "canonical": "https://formation.eiffa.fr/fiche-formation?id=9-2"
+  },
+  {
+    "id": "9-3",
+    "path": "formations/prevention-du-harcelement-moral-et-sexuel-9-3.html",
+    "canonical": "https://formation.eiffa.fr/fiche-formation?id=9-3"
+  },
+  {
+    "id": "9-4",
+    "path": "formations/sensibilisation-a-la-diversite-et-a-l-inclusion-9-4.html",
+    "canonical": "https://formation.eiffa.fr/fiche-formation?id=9-4"
+  },
+  {
+    "id": "9-5",
+    "path": "formations/sensibilisation-au-handicap-en-entreprise-9-5.html",
+    "canonical": "https://formation.eiffa.fr/fiche-formation?id=9-5"
+  },
+  {
+    "id": "9-6",
+    "path": "formations/formation-de-formateurs-occasionnels-9-6.html",
+    "canonical": "https://formation.eiffa.fr/fiche-formation?id=9-6"
+  },
+  {
+    "id": "10-1",
+    "path": "formations/francais-langue-etrangere-a2-10-1.html",
+    "canonical": "https://formation.eiffa.fr/fiche-formation?id=10-1"
+  },
+  {
+    "id": "10-2",
+    "path": "formations/francais-langue-etrangere-b1-10-2.html",
+    "canonical": "https://formation.eiffa.fr/fiche-formation?id=10-2"
+  },
+  {
+    "id": "10-3",
+    "path": "formations/francais-langue-etrangere-b2-10-3.html",
+    "canonical": "https://formation.eiffa.fr/fiche-formation?id=10-3"
+  },
+  {
+    "id": "10-4",
+    "path": "formations/anglais-professionnel-10-4.html",
+    "canonical": "https://formation.eiffa.fr/fiche-formation?id=10-4"
+  },
+  {
+    "id": "10-5",
+    "path": "formations/accueil-et-relation-client-vip-10-5.html",
+    "canonical": "https://formation.eiffa.fr/fiche-formation?id=10-5"
+  },
+  {
+    "id": "10-6",
+    "path": "formations/excellence-de-service-et-grande-remise-10-6.html",
+    "canonical": "https://formation.eiffa.fr/fiche-formation?id=10-6"
+  }
+]
