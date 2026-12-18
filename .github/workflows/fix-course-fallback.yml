@@ -1,0 +1,32 @@
+name: Remove obsolete course fallback
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/fix-course-fallback.yml'
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Remove hidden obsolete fallback from static courses
+        run: |
+          python3 - <<'PY'
+          import json,re,pathlib
+          manifest=json.loads(pathlib.Path('formations/migration-manifest.json').read_text())
+          assert len(manifest)==60
+          for item in manifest:
+              p=pathlib.Path(item['path'])
+              s=p.read_text()
+              new,n=re.subn(r'<div id="missing" hidden><p>Formation introuvable\. <a href="\.\./formations\.html">Consulter le catalogue\.</a></p></div>','',s)
+              assert n==1, (p,n)
+              p.write_text(new)
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add formations/*.html
+          git commit -m "Remove obsolete missing-course fallback from 60 static pages"
+          git push
