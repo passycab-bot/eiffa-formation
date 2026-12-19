@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://formation.eiffa.fr/</loc></url>
+  <url><loc>https://formation.eiffa.fr/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://formation.eiffa.fr/formations</loc></url>
-  <url><loc>https://formation.eiffa.fr/entreprises</loc></url>
+  <url><loc>https://formation.eiffa.fr/entreprises</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://formation.eiffa.fr/formateurs</loc></url>
   <url><loc>https://formation.eiffa.fr/contact</loc></url>
   <url><loc>https://formation.eiffa.fr/informations-juridiques</loc></url>
@@ -85,10 +85,10 @@
 <url><loc>https://formation.eiffa.fr/blog/rediger-prompt-professionnel</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://formation.eiffa.fr/blog/formation-copilot-outlook-emails-clients</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://formation.eiffa.fr/blog/creation-contenu-ia-facebook-instagram</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://formation.eiffa.fr/formation-ia</loc></url>
-  <url><loc>https://formation.eiffa.fr/formation-incendie</loc></url>
-  <url><loc>https://formation.eiffa.fr/formation-commerce</loc></url>
-  <url><loc>https://formation.eiffa.fr/formation-management</loc></url>
+  <url><loc>https://formation.eiffa.fr/formation-ia</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://formation.eiffa.fr/formation-incendie</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://formation.eiffa.fr/formation-commerce</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://formation.eiffa.fr/formation-management</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://formation.eiffa.fr/formation-secteur-immobilier</loc></url>
   <url><loc>https://formation.eiffa.fr/formation-secteur-automobile</loc></url>
   <url><loc>https://formation.eiffa.fr/formation-secteur-hotellerie</loc></url>
