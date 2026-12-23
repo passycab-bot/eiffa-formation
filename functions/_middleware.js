@@ -1,10 +1,20 @@
 // Render the existing catalogue on the server, using the HTML file as the single source.
 const escape = value => String(value ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-export function renderCourse(source, id) {
-  const match = source.match(/const data=(\[[\s\S]*?\]);const d=data\.find/);
+// Both the browser and the server use the same embedded JSON and URL overrides.
+export function readCatalogue(source) {
+  const match=source.match(/const data\s*=\s*(\[[\s\S]*?\]);\s*(?:const seo\s*=|const d=data\.find)/);
   if (!match) throw new Error("Catalogue data not found");
-  const d = JSON.parse(match[1]).find(item => item.id === id);
+  const extra=source.match(/const seo\s*=\s*(\{[\s\S]*?\});\s*const d=data\.find/);
+  const links=source.match(/canonical\.href=\((\{[^;]*?\})\)\[id\]/);
+  return {courses:JSON.parse(match[1]),seo:extra?JSON.parse(extra[1]):{},urls:links?JSON.parse(links[1]):{}};
+}
+export function renderCourse(source, id, catalogue = readCatalogue(source)) {
+  const d = catalogue.courses.find(item => item.id === id);
   if (!d) return null;
+  const e=catalogue.seo[d.id];
+  const canonical=catalogue.urls[d.id] || "https://formation.eiffa.fr/fiche-formation?id="+encodeURIComponent(d.id);
+  const title=e?.title || d.title+" | EIFFA Formation";
+  const description=e?.description || (d.reg ? d.title+" : renseignements sur un parcours en développement. Aucune inscription ouverte chez EIFFA Formation." : d.title+" : découvrez le programme indicatif, les objectifs et les modalités de formation en entreprise. Demandez un devis à EIFFA Formation.");
   let html = source.replace(/<script\b[^>]*>[\s\S]*?<\/script>/g, "");
   const put = (id, value, raw=false) => {
     const re = new RegExp('(<([a-z0-9]+)\\b[^>]*\\bid="'+id+'"[^>]*>)[\\s\\S]*?(<\\/\\2>)');
@@ -35,15 +45,32 @@ export function renderCourse(source, id) {
     "request-link":d.reg?"Demander des renseignements":"Étudier mon besoin / demander un devis",
     "top-request":d.reg?"Demander des renseignements":"Demander un devis"
   };
+  if(e) {
+    values.intro=e.intro;
+    values["top-request"]="Demander un devis pour cette formation";
+    values["request-link"]="Recevoir un devis personnalisé";
+    const links=e.links.map(link=>'<li><a href="'+escape(link.url)+'">'+escape(link.title)+'</a></li>').join("");
+    const extra="<h2>"+escape(e.heading)+"</h2><p>"+escape(e.body)+"</p><h2>Formations complémentaires</h2><ul>"+links+"</ul>";
+    const anchor="<h2>Accessibilité et accompagnement</h2>";
+    html=html.replace(anchor,()=>extra+anchor);
+  }
   for (const [key,value] of Object.entries(values)) put(key,value);
   put("objectives",d.program.map(t=>"<li>"+escape(t)+"</li>").join(""),true);
   put("modules",(d.modules||d.program).map((t,i)=>"<li>"+escape(d.modules?t:(["Repères et apports : ","Application encadrée : ","Exercice et synthèse : "][i]||"")+t)+"</li>").join(""),true);
   for (const id of ["top-request","request-link"]) attr(id,"href",d.url);
   if(d.source){attr("source-link","href",d.source);attr("source-wrap","hidden",null);}
   attr("sheet","hidden",null);attr("sheet","style",null);
-  html=html.replace(/<noscript>[\s\S]*?<\/noscript>/g,"");
-  html=html.replace(/<title>[\s\S]*?<\/title>/,"<title>"+escape(d.title)+" | EIFFA Formation</title>");
-  html=html.replace("</head>",'<meta name="robots" content="'+(d.reg?"noindex,nofollow":"index,follow")+'"><link rel="canonical" href="https://formation.eiffa.fr/fiche-formation?id='+encodeURIComponent(d.id)+'"><meta name="description" content="'+escape("Formation "+d.title+" : objectifs, programme, public et modalités. Consultez la fiche EIFFA Formation et demandez un devis adapté à votre équipe.")+'"></head>');
+  html=html.replace(/<noscript>[\s\S]*?<\/noscript>/g,"")
+    .replace(/<div id="missing" hidden>[\s\S]*?<\/div>/,"")
+    .replace(/(<div class="eiffa-sticky-quote"><a href=")[^"]+(")/,(_,start,end)=>start+escape(d.url)+end)
+    .replace(/<title>[\s\S]*?<\/title>/,()=>"<title>"+escape(title)+"</title>");
+  let meta='<meta name="robots" content="'+(d.reg?"noindex,nofollow":"index,follow")+'"><meta name="description" content="'+escape(description)+'">';
+  if (!d.reg) {
+    const schema={"@context":"https://schema.org","@type":"Course",name:d.title,description:d.program.join(" "),url:canonical,
+      provider:{"@type":"Organization",name:"EIFFA Formation",url:"https://formation.eiffa.fr/"}};
+    meta+='<link rel="canonical" href="'+escape(canonical)+'"><script type="application/ld+json">'+JSON.stringify(schema).replace(/</g,"\\u003c")+'</script>';
+  }
+  html=html.replace("</head>",()=>meta+"</head>");
   return html.replace("</body>",'<script defer src="/assets/eiffa-statistiques.js"></script><script>document.getElementById("print-sheet").addEventListener("click",()=>window.print());</script></body>');
 }
 export async function onRequest(context) {
@@ -56,7 +83,7 @@ export async function onRequest(context) {
   const source=await original.text();
   let rendered;
   try { rendered=renderCourse(source,url.searchParams.get("id")); }
-  catch { return new Response(source,{headers:{"Content-Type":"text/html; charset=utf-8"}}); }
+  catch { return new Response(context.request.method==="HEAD"?null:source,{headers:{"Content-Type":"text/html; charset=utf-8"}}); }
   const headers={"Content-Type":"text/html; charset=utf-8","Cache-Control":"no-cache"};
   if(!rendered){headers["X-Robots-Tag"]="noindex";return new Response(context.request.method==="HEAD"?null:'<!doctype html><html lang="fr"><title>Formation introuvable</title><h1>Formation introuvable</h1><a href="/formations">Consulter le catalogue</a></html>',{status:404,headers});}
   return new Response(context.request.method==="HEAD"?null:rendered,{headers});
