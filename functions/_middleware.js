@@ -42,13 +42,13 @@ export function renderCourse(source, id, catalogue = readCatalogue(source)) {
     "duration":duration,"access":d.access,"delivery":delivery,"assessment":d.assessment||"Modalités d’évaluation du référentiel applicable à confirmer ; aucune évaluation certificative proposée par EIFFA à ce stade.",
     "course-reference":"Réf. EIFFA-"+d.id,"summary-duration":duration,"summary-delivery":delivery,"price-detail":priceDetail,
     "summary-price":chat?price+" · 7 heures":d.reg?"Renseignements uniquement — inscriptions fermées":price?"À partir de "+price+" — indicatif, sur devis":"Sur devis — proposition personnalisée",
-    "request-link":d.reg?"Demander des renseignements":"Étudier mon besoin / demander un devis",
-    "top-request":d.reg?"Demander des renseignements":"Demander un devis"
+    "request-link":d.reg?"Demander des renseignements":"Demander un devis gratuit",
+    "top-request":d.reg?"Demander des renseignements":"Demander un devis gratuit"
   };
   if(e) {
     values.intro=e.intro;
-    values["top-request"]="Demander un devis pour cette formation";
-    values["request-link"]="Recevoir un devis personnalisé";
+    values["top-request"]="Demander un devis gratuit";
+    values["request-link"]="Demander un devis gratuit";
     const links=e.links.map(link=>'<li><a href="'+escape(link.url)+'">'+escape(link.title)+'</a></li>').join("");
     const extra="<h2>"+escape(e.heading)+"</h2><p>"+escape(e.body)+"</p><h2>Formations complémentaires</h2><ul>"+links+"</ul>";
     const anchor="<h2>Accessibilité et accompagnement</h2>";
@@ -58,9 +58,10 @@ export function renderCourse(source, id, catalogue = readCatalogue(source)) {
   put("objectives",d.program.map(t=>"<li>"+escape(t)+"</li>").join(""),true);
   put("modules",(d.modules||d.program).map((t,i)=>"<li>"+escape(d.modules?t:(["Repères et apports : ","Application encadrée : ","Exercice et synthèse : "][i]||"")+t)+"</li>").join(""),true);
   for (const id of ["top-request","request-link"]) attr(id,"href",d.url);
+  if(!d.reg) html=html.replace(/(<a [^>]*id="request-link"[^>]*>.*?<\/div>)/, "$1"+"<p class=\"note eiffa-commercial-contact\">Devis gratuit et sans engagement. Programme, tarif et disponibilités confirmés avant tout engagement. <a href=\"tel:+33680272594\">06 80 27 25 94</a> · <a href=\"https://wa.me/33680272594\">WhatsApp Business</a></p>");
   if(d.source){attr("source-link","href",d.source);attr("source-wrap","hidden",null);}
   attr("sheet","hidden",null);attr("sheet","style",null);
-  html=html.replace(/<noscript>[\s\S]*?<\/noscript>/g,"")
+  html=html.replace('<div class="eiffa-sticky-quote" style="display:none"><a href="/entreprises#request">Demander des renseignements</a>',()=>'<div class="eiffa-sticky-quote"><a href="'+escape(d.url)+'">'+values["request-link"]+'</a>').replace(/<noscript>[\s\S]*?<\/noscript>/g,"")
     .replace(/<div id="missing" hidden>[\s\S]*?<\/div>/,"")
     .replace(/(<div class="eiffa-sticky-quote"><a href=")[^"]+(")/,(_,start,end)=>start+escape(d.url)+end)
     .replace(/<title>[\s\S]*?<\/title>/,()=>"<title>"+escape(title)+"</title>");
